@@ -4,6 +4,11 @@
   "description": "Hugo module for image alt-text descriptions",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@11.29.1",
+  "engines": {
+    "node": "^24",
+    "pnpm": "^11"
+  },
   "scripts": {
     "lint:js": "eslint assets/js/**/*.js",
     "lint:css": "stylelint assets/css/**/*.css"
